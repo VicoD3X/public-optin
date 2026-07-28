@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Scénario MacLead : formulaire complet proposant trois préférences de réponse sans opt-in juridiquement exploitable."
+    />
+    <title>Volkswagen Tiguan occasion - MacAuto Dealer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-main">
+        <a class="brand" href="index.html" aria-label="Accueil MacAuto Dealer">
+          <span class="brand-mark">MA</span>
+          <span class="brand-copy">
+            <span>MacAuto Dealer</span>
+            <small>Le VO nouvelle génération</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="#vehicule">Nos véhicules</a>
+          <a href="#reprise">Reprise</a>
+          <a class="nav-cta" href="#demande">Demander des informations</a>
+        </nav>
+      </div>
+      <div class="scenario-wrap">
+        <div class="scenario-bar">
+          <span class="scenario-index">Scénario 04</span>
+          <span class="scenario-title">SANS OPT-IN · AVEC MULTI-CHOIX</span>
+          <span class="scenario-divider"></span>
+          <span class="status-chip negative">Opt-in absent</span>
+          <span class="status-chip positive">Multi-choix présent</span>
+          <nav class="scenario-nav" aria-label="Changer de scénario">
+            <a href="01-sans-optin-sans-multichoix.html">01</a>
+            <a href="02-avec-optin-sans-multichoix.html">02</a>
+            <a href="03-avec-optin-avec-multichoix.html">03</a>
+            <a href="04-sans-optin-avec-multichoix.html" aria-current="page">04</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="vehicule" class="page-shell">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html">Véhicules d'occasion</a>
+        <span>/</span>
+        <span>Volkswagen Tiguan</span>
+      </nav>
+
+      <div class="vehicle-grid">
+        <section class="vehicle-column">
+          <figure class="vehicle-media">
+            <img
+              src="assets/tiguan-source-000.jpg"
+              alt="Volkswagen Tiguan II présenté par MacAuto Dealer"
+            />
+            <div class="media-badges">
+              <span class="media-badge">Garantie 12 mois</span>
+              <span class="media-badge">Disponible</span>
+            </div>
+            <span class="media-counter">1 / 12 photos</span>
+          </figure>
+
+          <div class="vehicle-heading">
+            <p class="eyebrow">Occasion sélectionnée · Réf. ML-VO-001</p>
+            <h1>Volkswagen Tiguan II</h1>
+            <p class="vehicle-subtitle">
+              Confortline 2.0 TDI 150 BlueMotion · 4MOTION · DSG7
+            </p>
+            <div class="price-line">
+              <strong class="vehicle-price">16 490 €</strong>
+              <span class="finance">ou 249 €/mois*</span>
+            </div>
+          </div>
+
+          <div class="spec-grid" aria-label="Caractéristiques principales">
+            <div class="spec"><span>Mise en circulation</span><strong>06/2016</strong></div>
+            <div class="spec"><span>Kilométrage</span><strong>155 000 km</strong></div>
+            <div class="spec"><span>Énergie</span><strong>Diesel · 150 ch</strong></div>
+            <div class="spec"><span>Transmission</span><strong>DSG7 · 4MOTION</strong></div>
+          </div>
+
+          <article class="content-card">
+            <h2>Équipements principaux</h2>
+            <ul class="equipment-list">
+              <li>Climatisation automatique 3 zones</li>
+              <li>Navigation Discover Media et App-Connect</li>
+              <li>Caméra de recul, Park Assist et radars</li>
+              <li>Régulateur adaptatif ACC et Front Assist</li>
+              <li>Projecteurs Full LED et Light Assist</li>
+              <li>Sièges avant chauffants et accès sans clé</li>
+            </ul>
+          </article>
+
+          <article id="reprise" class="content-card dealer-strip">
+            <span class="dealer-mark">ML</span>
+            <span class="dealer-copy">
+              <strong>MacAuto Dealer Nancy</strong>
+              <span>Véhicule contrôlé · Reprise possible · Livraison France</span>
+            </span>
+            <span class="dealer-rating">★ 4,8 / 5</span>
+          </article>
+        </section>
+
+        <aside id="demande" class="lead-column">
+          <div class="lead-card">
+            <div class="lead-card-head">
+              <span class="form-kicker">Réponse personnalisée</span>
+              <h2>Ce Tiguan vous intéresse ?</h2>
+              <p>Complétez votre demande puis indiquez simplement vos préférences de réponse.</p>
+            </div>
+            <form class="lead-form" action="#" method="get">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="prenom-04">Prénom *</label>
+                  <input id="prenom-04" name="prenom" type="text" placeholder="Nicolas" required />
+                </div>
+                <div class="field">
+                  <label for="nom-04">Nom *</label>
+                  <input id="nom-04" name="nom" type="text" placeholder="Tessier" required />
+                </div>
+                <div class="field">
+                  <label for="email-04">E-mail *</label>
+                  <input id="email-04" name="email" type="email" placeholder="nom@exemple.fr" required />
+                </div>
+                <div class="field">
+                  <label for="telephone-04">Téléphone *</label>
+                  <input id="telephone-04" name="telephone" type="tel" placeholder="06 00 00 00 00" required />
+                </div>
+                <div class="field full">
+                  <label for="postal-04">Code postal *</label>
+                  <input id="postal-04" name="code-postal" inputmode="numeric" placeholder="54000" required />
+                </div>
+                <div class="field full">
+                  <label for="message-04">Votre demande</label>
+                  <textarea id="message-04" name="message">Le véhicule est-il toujours disponible ? Proposez-vous une reprise et serait-il possible d'avoir davantage de photos ?</textarea>
+                </div>
+              </div>
+
+              <div class="consent-area warning">
+                <div class="consent-title">
+                  <span>Comment préférez-vous recevoir la réponse ?</span>
+                  <small>Préférences simples</small>
+                </div>
+                <div class="preference-grid">
+                  <label class="preference" for="preference-call-04">
+                    <input id="preference-call-04" name="preference-telephone" type="checkbox" />
+                    <span>Téléphone</span>
+                  </label>
+                  <label class="preference" for="preference-sms-04">
+                    <input id="preference-sms-04" name="preference-sms" type="checkbox" />
+                    <span>SMS</span>
+                  </label>
+                  <label class="preference" for="preference-email-04">
+                    <input id="preference-email-04" name="preference-email" type="checkbox" />
+                    <span>E-mail</span>
+                  </label>
+                </div>
+              </div>
+
+              <p class="legal-note">
+                Les informations saisies sont utilisées pour traiter votre demande.
+                Ces boutons expriment une préférence de réponse, sans identifier clairement
+                le responsable, la finalité, la durée ou les modalités de retrait.
+              </p>
+
+              <button class="submit-button" type="button">Envoyer ma demande</button>
+              <p class="privacy-line"><span class="privacy-dot"></span> Démonstration : aucun lead réel n'est envoyé</p>
+            </form>
+          </div>
+
+          <div class="demo-verdict partial">
+            <strong>Après envoi · Lead créé, préférences ≠ permissions</strong>
+            <p>
+              Le CRM connaît les canaux souhaités, mais le système ne dispose pas d'un reçu
+              juridiquement complet. Les automatisations restent bloquées jusqu'à régularisation.
+            </p>
+          </div>
+
+          <details class="flow-explainer">
+            <summary>Voir l'explication avant / après</summary>
+            <div class="flow-grid">
+              <div class="flow-step">
+                <span>Avant envoi</span>
+                <p>Le client choisit trois moyens de réponse dans une interface claire et complète.</p>
+              </div>
+              <div class="flow-step">
+                <span>Après envoi</span>
+                <p>Le lead et les préférences sont transmis, mais aucune preuve complète n'est créée.</p>
+              </div>
+              <div class="flow-step">
+                <span>Adaptation</span>
+                <p>Transformer chaque préférence en opt-in explicite avec identité, objet, durée et retrait.</p>
+              </div>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span><strong>MacAuto Dealer</strong> · Démonstrateur indépendant de parcours opt-in</span>
+        <span class="footer-links"><a href="index.html">Les 4 scénarios</a><a href="#">Mentions légales</a></span>
+      </div>
+    </footer>
+  </body>
+</html>
