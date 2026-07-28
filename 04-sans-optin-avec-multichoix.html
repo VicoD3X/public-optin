@@ -113,26 +113,27 @@
               <p>Complétez votre demande puis indiquez simplement vos préférences de réponse.</p>
             </div>
             <form class="lead-form" action="#" method="get">
+              <p class="prefill-status">Profil de démonstration chargé · Nicolas Tessier · Nancy</p>
               <div class="field-grid">
                 <div class="field">
                   <label for="prenom-04">Prénom *</label>
-                  <input id="prenom-04" name="prenom" type="text" placeholder="Nicolas" required />
+                  <input id="prenom-04" name="prenom" type="text" value="Nicolas" autocomplete="given-name" required />
                 </div>
                 <div class="field">
                   <label for="nom-04">Nom *</label>
-                  <input id="nom-04" name="nom" type="text" placeholder="Tessier" required />
+                  <input id="nom-04" name="nom" type="text" value="Tessier" autocomplete="family-name" required />
                 </div>
                 <div class="field">
                   <label for="email-04">E-mail *</label>
-                  <input id="email-04" name="email" type="email" placeholder="nom@exemple.fr" required />
+                  <input id="email-04" name="email" type="email" value="nicolas.tessier@example.com" autocomplete="email" required />
                 </div>
                 <div class="field">
                   <label for="telephone-04">Téléphone *</label>
-                  <input id="telephone-04" name="telephone" type="tel" placeholder="06 00 00 00 00" required />
+                  <input id="telephone-04" name="telephone" type="tel" value="06 00 00 00 00" autocomplete="tel" required />
                 </div>
                 <div class="field full">
                   <label for="postal-04">Code postal *</label>
-                  <input id="postal-04" name="code-postal" inputmode="numeric" placeholder="54000" required />
+                  <input id="postal-04" name="code-postal" inputmode="numeric" value="54000" autocomplete="postal-code" required />
                 </div>
                 <div class="field full">
                   <label for="message-04">Votre demande</label>
@@ -149,14 +150,17 @@
                   <label class="preference" for="preference-call-04">
                     <input id="preference-call-04" name="preference-telephone" type="checkbox" />
                     <span>Téléphone</span>
+                    <small class="preference-feedback">Préférence notée, sans preuve d'opt-in.</small>
                   </label>
                   <label class="preference" for="preference-sms-04">
                     <input id="preference-sms-04" name="preference-sms" type="checkbox" />
                     <span>SMS</span>
+                    <small class="preference-feedback">Préférence notée, sans preuve d'opt-in.</small>
                   </label>
                   <label class="preference" for="preference-email-04">
                     <input id="preference-email-04" name="preference-email" type="checkbox" />
                     <span>E-mail</span>
+                    <small class="preference-feedback">Préférence notée, sans preuve d'opt-in.</small>
                   </label>
                 </div>
               </div>
@@ -167,7 +171,33 @@
                 le responsable, la finalité, la durée ou les modalités de retrait.
               </p>
 
-              <button class="submit-button" type="button">Envoyer ma demande</button>
+              <details class="submission-simulation">
+                <summary class="submit-button">
+                  <span class="submit-default">Envoyer ma demande</span>
+                  <span class="submit-open">Demande simulée ✓</span>
+                </summary>
+                <div class="submit-feedback partial">
+                  <span class="feedback-icon">!</span>
+                  <div>
+                    <strong>Lead créé · Préférences enregistrées, permissions bloquées</strong>
+                    <p>Le CRM mémorise les choix, mais ils ne constituent pas des opt-in complets :</p>
+                    <div class="channel-receipt">
+                      <span class="receipt-chip phone">
+                        <span class="preference-off">Téléphone · non choisi</span>
+                        <span class="preference-on">Téléphone · préférence seule</span>
+                      </span>
+                      <span class="receipt-chip sms">
+                        <span class="preference-off">SMS · non choisi</span>
+                        <span class="preference-on">SMS · préférence seule</span>
+                      </span>
+                      <span class="receipt-chip email">
+                        <span class="preference-off">E-mail · non choisi</span>
+                        <span class="preference-on">E-mail · préférence seule</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </details>
               <p class="privacy-line"><span class="privacy-dot"></span> Démonstration : aucun lead réel n'est envoyé</p>
             </form>
           </div>

@@ -113,26 +113,27 @@
               <p>Complétez votre demande. Un conseiller préparera les informations utiles.</p>
             </div>
             <form class="lead-form" action="#" method="get">
+              <p class="prefill-status">Profil de démonstration chargé · Nicolas Tessier · Nancy</p>
               <div class="field-grid">
                 <div class="field">
                   <label for="prenom-01">Prénom *</label>
-                  <input id="prenom-01" name="prenom" type="text" placeholder="Nicolas" required />
+                  <input id="prenom-01" name="prenom" type="text" value="Nicolas" autocomplete="given-name" required />
                 </div>
                 <div class="field">
                   <label for="nom-01">Nom *</label>
-                  <input id="nom-01" name="nom" type="text" placeholder="Tessier" required />
+                  <input id="nom-01" name="nom" type="text" value="Tessier" autocomplete="family-name" required />
                 </div>
                 <div class="field">
                   <label for="email-01">E-mail *</label>
-                  <input id="email-01" name="email" type="email" placeholder="nom@exemple.fr" required />
+                  <input id="email-01" name="email" type="email" value="nicolas.tessier@example.com" autocomplete="email" required />
                 </div>
                 <div class="field">
                   <label for="telephone-01">Téléphone *</label>
-                  <input id="telephone-01" name="telephone" type="tel" placeholder="06 00 00 00 00" required />
+                  <input id="telephone-01" name="telephone" type="tel" value="06 00 00 00 00" autocomplete="tel" required />
                 </div>
                 <div class="field full">
                   <label for="postal-01">Code postal *</label>
-                  <input id="postal-01" name="code-postal" inputmode="numeric" placeholder="54000" required />
+                  <input id="postal-01" name="code-postal" inputmode="numeric" value="54000" autocomplete="postal-code" required />
                 </div>
                 <div class="field full">
                   <label for="message-01">Votre demande</label>
@@ -145,7 +146,22 @@
                 concernant ce véhicule. Aucun consentement de prospection n'est recueilli ici.
               </p>
 
-              <button class="submit-button" type="button">Envoyer ma demande</button>
+              <details class="submission-simulation">
+                <summary class="submit-button">
+                  <span class="submit-default">Envoyer ma demande</span>
+                  <span class="submit-open">Demande simulée ✓</span>
+                </summary>
+                <div class="submit-feedback blocked">
+                  <span class="feedback-icon">!</span>
+                  <div>
+                    <strong>Lead enregistré, aucun canal automatisé autorisé</strong>
+                    <p>
+                      Le CRM reçoit bien Nicolas, ses coordonnées et sa demande. Sans opt-in,
+                      l'appel, le SMS et l'e-mail automatisés restent bloqués.
+                    </p>
+                  </div>
+                </div>
+              </details>
               <p class="privacy-line"><span class="privacy-dot"></span> Démonstration : aucun lead réel n'est envoyé</p>
             </form>
           </div>

@@ -113,26 +113,27 @@
               <p>Complétez votre demande puis choisissez librement chaque canal de réponse.</p>
             </div>
             <form class="lead-form" action="#" method="get">
+              <p class="prefill-status">Profil de démonstration chargé · Nicolas Tessier · Nancy</p>
               <div class="field-grid">
                 <div class="field">
                   <label for="prenom-03">Prénom *</label>
-                  <input id="prenom-03" name="prenom" type="text" placeholder="Nicolas" required />
+                  <input id="prenom-03" name="prenom" type="text" value="Nicolas" autocomplete="given-name" required />
                 </div>
                 <div class="field">
                   <label for="nom-03">Nom *</label>
-                  <input id="nom-03" name="nom" type="text" placeholder="Tessier" required />
+                  <input id="nom-03" name="nom" type="text" value="Tessier" autocomplete="family-name" required />
                 </div>
                 <div class="field">
                   <label for="email-03">E-mail *</label>
-                  <input id="email-03" name="email" type="email" placeholder="nom@exemple.fr" required />
+                  <input id="email-03" name="email" type="email" value="nicolas.tessier@example.com" autocomplete="email" required />
                 </div>
                 <div class="field">
                   <label for="telephone-03">Téléphone *</label>
-                  <input id="telephone-03" name="telephone" type="tel" placeholder="06 00 00 00 00" required />
+                  <input id="telephone-03" name="telephone" type="tel" value="06 00 00 00 00" autocomplete="tel" required />
                 </div>
                 <div class="field full">
                   <label for="postal-03">Code postal *</label>
-                  <input id="postal-03" name="code-postal" inputmode="numeric" placeholder="54000" required />
+                  <input id="postal-03" name="code-postal" inputmode="numeric" value="54000" autocomplete="postal-code" required />
                 </div>
                 <div class="field full">
                   <label for="message-03">Votre demande</label>
@@ -151,18 +152,21 @@
                     <strong>Téléphone</strong>
                     J'autorise <em>MacAuto Dealer Nancy</em> à m'appeler au sujet de
                     ce Tiguan jusqu'au 28/07/2027.
+                    <span class="choice-feedback">Téléphone ajouté au reçu de consentement.</span>
                   </label>
                   <label class="choice" for="consent-sms-03">
                     <input id="consent-sms-03" name="consentement-sms" type="checkbox" />
                     <strong>SMS</strong>
                     J'autorise <em>MacAuto Dealer Nancy</em> à m'envoyer des SMS pour le suivi
                     de cette demande et de ce véhicule jusqu'au 28/07/2027.
+                    <span class="choice-feedback">SMS ajouté au reçu de consentement.</span>
                   </label>
                   <label class="choice" for="consent-email-03">
                     <input id="consent-email-03" name="consentement-email" type="checkbox" />
                     <strong>E-mail</strong>
                     J'autorise <em>MacAuto Dealer Nancy</em> à m'adresser des e-mails relatifs
                     à cette demande et à ce véhicule jusqu'au 28/07/2027.
+                    <span class="choice-feedback">E-mail ajouté au reçu de consentement.</span>
                   </label>
                 </div>
               </div>
@@ -172,7 +176,33 @@
                 moment ; la preuve et la date de chaque consentement restent consultables.
               </p>
 
-              <button class="submit-button" type="button">Envoyer ma demande</button>
+              <details class="submission-simulation">
+                <summary class="submit-button">
+                  <span class="submit-default">Envoyer ma demande</span>
+                  <span class="submit-open">Demande simulée ✓</span>
+                </summary>
+                <div class="submit-feedback allowed">
+                  <span class="feedback-icon">✓</span>
+                  <div>
+                    <strong>Lead créé · Reçu multicanal généré</strong>
+                    <p>Le moteur n'active que les permissions sélectionnées :</p>
+                    <div class="channel-receipt">
+                      <span class="receipt-chip phone">
+                        <span class="channel-off">Téléphone · bloqué</span>
+                        <span class="channel-on">Téléphone · autorisé</span>
+                      </span>
+                      <span class="receipt-chip sms">
+                        <span class="channel-off">SMS · bloqué</span>
+                        <span class="channel-on">SMS · autorisé</span>
+                      </span>
+                      <span class="receipt-chip email">
+                        <span class="channel-off">E-mail · bloqué</span>
+                        <span class="channel-on">E-mail · autorisé</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </details>
               <p class="privacy-line"><span class="privacy-dot"></span> Démonstration : aucun lead réel n'est envoyé</p>
             </form>
           </div>

@@ -113,26 +113,27 @@
               <p>Complétez votre demande. Un conseiller préparera les informations utiles.</p>
             </div>
             <form class="lead-form" action="#" method="get">
+              <p class="prefill-status">Profil de démonstration chargé · Nicolas Tessier · Nancy</p>
               <div class="field-grid">
                 <div class="field">
                   <label for="prenom-02">Prénom *</label>
-                  <input id="prenom-02" name="prenom" type="text" placeholder="Nicolas" required />
+                  <input id="prenom-02" name="prenom" type="text" value="Nicolas" autocomplete="given-name" required />
                 </div>
                 <div class="field">
                   <label for="nom-02">Nom *</label>
-                  <input id="nom-02" name="nom" type="text" placeholder="Tessier" required />
+                  <input id="nom-02" name="nom" type="text" value="Tessier" autocomplete="family-name" required />
                 </div>
                 <div class="field">
                   <label for="email-02">E-mail *</label>
-                  <input id="email-02" name="email" type="email" placeholder="nom@exemple.fr" required />
+                  <input id="email-02" name="email" type="email" value="nicolas.tessier@example.com" autocomplete="email" required />
                 </div>
                 <div class="field">
                   <label for="telephone-02">Téléphone *</label>
-                  <input id="telephone-02" name="telephone" type="tel" placeholder="06 00 00 00 00" required />
+                  <input id="telephone-02" name="telephone" type="tel" value="06 00 00 00 00" autocomplete="tel" required />
                 </div>
                 <div class="field full">
                   <label for="postal-02">Code postal *</label>
-                  <input id="postal-02" name="code-postal" inputmode="numeric" placeholder="54000" required />
+                  <input id="postal-02" name="code-postal" inputmode="numeric" value="54000" autocomplete="postal-code" required />
                 </div>
                 <div class="field full">
                   <label for="message-02">Votre demande</label>
@@ -151,6 +152,9 @@
                   J'autorise <em>MacAuto Dealer Nancy</em> à me contacter par téléphone
                   pour répondre à cette demande
                   jusqu'au 28/07/2027. Retrait possible à tout moment et preuve disponible sur demande.
+                  <span class="choice-feedback">
+                    Téléphone activé : un reçu de consentement spécifique pourra être conservé.
+                  </span>
                 </label>
               </div>
 
@@ -159,7 +163,32 @@
                 Le consentement téléphonique est facultatif, spécifique et non précoché.
               </p>
 
-              <button class="submit-button" type="button">Envoyer ma demande</button>
+              <details class="submission-simulation">
+                <summary class="submit-button">
+                  <span class="submit-default">Envoyer ma demande</span>
+                  <span class="submit-open">Demande simulée ✓</span>
+                </summary>
+                <div class="submit-feedback blocked state-without-consent">
+                  <span class="feedback-icon">!</span>
+                  <div>
+                    <strong>Lead créé, mais téléphone bloqué</strong>
+                    <p>
+                      La case n'est pas cochée : Nicolas reste qualifié dans le CRM,
+                      sans autorisation de rappel automatisé.
+                    </p>
+                  </div>
+                </div>
+                <div class="submit-feedback allowed state-with-consent">
+                  <span class="feedback-icon">✓</span>
+                  <div>
+                    <strong>Lead créé et téléphone activé</strong>
+                    <p>
+                      La case cochée produit une permission traçable pour l'appel.
+                      Le SMS et l'e-mail restent bloqués.
+                    </p>
+                  </div>
+                </div>
+              </details>
               <p class="privacy-line"><span class="privacy-dot"></span> Démonstration : aucun lead réel n'est envoyé</p>
             </form>
           </div>

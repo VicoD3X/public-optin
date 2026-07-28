@@ -24,6 +24,10 @@ explique :
 - ce que le système peut réellement activer après l’envoi ;
 - la modification concrète à apporter au formulaire.
 
+Les coordonnées fictives de Nicolas Tessier sont préremplies pour permettre une
+démonstration immédiate. Les cases réagissent au clic et la confirmation affiche
+le résultat précis produit par les choix effectués.
+
 ## Consulter la démonstration
 
 Ouvrir `index.html` dans un navigateur, puis sélectionner l’un des quatre
